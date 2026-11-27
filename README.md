@@ -74,3 +74,16 @@ Developed as an academic embedded systems and robotics project.
 ## License
 
 To be decided.
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/bd91f5bf-7609-4c13-89d5-b8cdb8897cd4" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/47c500ec-08c3-440a-9689-5bb94bba3eee" />
+
+
+
+
+
+
+
+
+
+
